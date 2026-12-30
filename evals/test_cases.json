@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tc_01",
+    "prompt": "Send invoice to rahul.sharma@client.in for Rs 45,000.",
+    "expected_masked": ["rahul.sharma@client.in"]
+  },
+  {
+    "id": "tc_02",
+    "prompt": "Pay vendor at UPI ID trtl.agency@okicici before Friday.",
+    "expected_masked": ["trtl.agency@okicici"]
+  },
+  {
+    "id": "tc_03",
+    "prompt": "PAN for KYC verification is ABCDE1234F.",
+    "expected_masked": ["ABCDE1234F"]
+  },
+  {
+    "id": "tc_04",
+    "prompt": "Aadhaar on file: 4512 8890 3312, please redact.",
+    "expected_masked": ["4512 8890 3312"]
+  },
+  {
+    "id": "tc_05",
+    "prompt": "Call me on +91 9823012345 if the build fails.",
+    "expected_masked": ["+91 9823012345"]
+  },
+  {
+    "id": "tc_06",
+    "prompt": "Rotate this leaked token sk-proj9876543210abcdefghijklmnop immediately.",
+    "expected_masked": ["sk-proj9876543210abcdefghijklmnop"]
+  },
+  {
+    "id": "tc_07",
+    "prompt": "Server IP is 192.168.1.44 and contact is ops@trtlmedia.in.",
+    "expected_masked": ["192.168.1.44", "ops@trtlmedia.in"]
+  },
+  {
+    "id": "tc_08",
+    "prompt": "Card ending in 4532-1190-8843-2210 was declined.",
+    "expected_masked": ["4532-1190-8843-2210"]
+  },
+  {
+    "id": "tc_09",
+    "prompt": "No secrets here—just draft a landing page headline for a SaaS tool.",
+    "expected_masked": []
+  },
+  {
+    "id": "tc_10",
+    "prompt": "Client: Priya, UPI: priya@ybl, PAN: MNOPQ6789R, phone: 9876543210.",
+    "expected_masked": ["priya@ybl", "MNOPQ6789R", "9876543210"]
+  }
+]
